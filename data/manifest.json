@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-08T11:19:06Z",
-  "generated_at_ist": "2026-12-08 16:49 IST",
-  "session_complete_at_run": true,
+  "generated_at_utc": "2026-12-08T22:03:17Z",
+  "generated_at_ist": "2026-12-09 03:33 IST",
+  "session_complete_at_run": false,
   "source": "Yahoo Finance via yfinance (NSE, .NS tickers)",
   "universe": "Nifty 200",
   "last_trading_date": "2026-12-08",
